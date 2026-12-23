@@ -1,5 +1,5 @@
-1. numpy
-2. pandas
-3. scikit-learn
-4. matplotlib.pyplot
-5. Catboost Regressor
+numpy
+pandas
+scikit-learn
+matplotlib.pyplot
+Catboost Regressor
