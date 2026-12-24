@@ -1,7 +1,7 @@
 # Square One Task — IITG.ai Freshers Recruitment
 
-**Name:** [Your Name]  
-**Roll Number:** [Your Roll Number]  
+**Name:** Arnav Agarwal  
+**Roll Number:** 260102210
 
 This repository contains my solution for **Task 1: Chess Player Rating (Elo) Prediction** from the IITG.ai Square One recruitment task.
 
